@@ -15,9 +15,11 @@ Most fashion recommendation platforms suggest clothes based on style, popularity
 
 | File | Description |
 |------|-------------|
-| `PAI_CODE_-_75_77.html` | Full Jupyter notebook export with code, outputs and results |
-| `images/` | Charts and diagrams used in this README |
+| `weather_clothing_recommendation_code.ipynb` | Full Jupyter notebook export with code, outputs and results |
+| `Images/` | Charts and diagrams used in this README |
 | `README.md` | Project overview |
+| `Datasets/` | Dataset files used in this README |
+
 
 > 💡 Open the `.html` file in your browser to view the complete notebook with all outputs.
 
